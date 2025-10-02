@@ -1,0 +1,8 @@
+C:\GitHub\Mini_Game\Mini_Game\Mini_Game\bin\Debug\Mini_Game.exe.config
+C:\GitHub\Mini_Game\Mini_Game\Mini_Game\bin\Debug\Mini_Game.exe
+C:\GitHub\Mini_Game\Mini_Game\Mini_Game\bin\Debug\Mini_Game.pdb
+C:\GitHub\Mini_Game\Mini_Game\Mini_Game\obj\Debug\Mini_Game.csproj.AssemblyReference.cache
+C:\GitHub\Mini_Game\Mini_Game\Mini_Game\obj\Debug\Mini_Game.csproj.CoreCompileInputs.cache
+C:\GitHub\Mini_Game\Mini_Game\Mini_Game\obj\Debug\Mini_Game.exe
+C:\GitHub\Mini_Game\Mini_Game\Mini_Game\obj\Debug\Mini_Game.pdb
+C:\GitHub\Mini_Game\Mini_Game\Mini_Game\obj\Debug\Mini_Game.exe.config
