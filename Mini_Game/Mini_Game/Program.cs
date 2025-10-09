@@ -4,6 +4,7 @@ using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
 using MiniGame_Lobby;
+
 namespace Mini_Game
 {
     class Program
@@ -12,6 +13,7 @@ namespace Mini_Game
         {
             Lobby lobby = new Lobby();
             lobby.box();
+            lobby.show();
         }
     }
 }

@@ -4,12 +4,43 @@ using System.IO.IsolatedStorage;
 using System.Linq;
 using System.Text;
 using System.Threading.Tasks;
+using RockPaperScissors;
 
 namespace MiniGame_Lobby
 {
-    //10월 4일 완료 
+    //10월 4일 box() 완료 
     class Lobby
     {
+        public void show()
+        {
+            Console.Clear();
+            box();
+
+            Console.Write("번호 선택: ");
+            string choice = Console.ReadLine();
+
+            switch (choice)
+            {
+                case "1":
+                    RockPaperScissorsGame game = new RockPaperScissorsGame();
+                    game.Start();
+                    break;
+                case "2":
+                    Console.WriteLine("게임을 종료합니다.");
+                    break;
+                default:
+                    Console.WriteLine("잘못된 입력입니다.");
+                    Console.WriteLine("잠시 후 메뉴로 돌아갑니다...");
+                    System.Threading.Thread.Sleep(1000);
+                    show();
+                    break;
+            }
+        }
+
+
+
+
+
         public void box()
         {
             int width = 50;
