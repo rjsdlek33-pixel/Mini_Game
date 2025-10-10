@@ -3,12 +3,16 @@
   "WorkspaceRootPath": "C:\\GitHub\\Mini_Game\\Mini_Game\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{7A9CA9BF-B594-4C4C-A7B3-6CA8CC455270}|Mini_Game\\Mini_Game.csproj|c:\\github\\mini_game\\mini_game\\mini_game\\lobby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{7A9CA9BF-B594-4C4C-A7B3-6CA8CC455270}|Mini_Game\\Mini_Game.csproj|solutionrelative:mini_game\\lobby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{7A9CA9BF-B594-4C4C-A7B3-6CA8CC455270}|Mini_Game\\Mini_Game.csproj|c:\\github\\mini_game\\mini_game\\mini_game\\gamebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9CA9BF-B594-4C4C-A7B3-6CA8CC455270}|Mini_Game\\Mini_Game.csproj|solutionrelative:mini_game\\gamebase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{7A9CA9BF-B594-4C4C-A7B3-6CA8CC455270}|Mini_Game\\Mini_Game.csproj|c:\\github\\mini_game\\mini_game\\mini_game\\rockpaperscissorsgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "AbsoluteMoniker": "D:0:0:{7A9CA9BF-B594-4C4C-A7B3-6CA8CC455270}|Mini_Game\\Mini_Game.csproj|C:\\GitHub\\Mini_Game\\Mini_Game\\mini_game\\rockpaperscissorsgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{7A9CA9BF-B594-4C4C-A7B3-6CA8CC455270}|Mini_Game\\Mini_Game.csproj|solutionrelative:mini_game\\rockpaperscissorsgame.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{7A9CA9BF-B594-4C4C-A7B3-6CA8CC455270}|Mini_Game\\Mini_Game.csproj|c:\\github\\mini_game\\mini_game\\mini_game\\lobby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{7A9CA9BF-B594-4C4C-A7B3-6CA8CC455270}|Mini_Game\\Mini_Game.csproj|solutionrelative:mini_game\\lobby.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{7A9CA9BF-B594-4C4C-A7B3-6CA8CC455270}|Mini_Game\\Mini_Game.csproj|C:\\GitHub\\Mini_Game\\Mini_Game\\mini_game\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -22,8 +26,21 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "GameBase.cs",
+              "DocumentMoniker": "C:\\GitHub\\Mini_Game\\Mini_Game\\Mini_Game\\GameBase.cs",
+              "RelativeDocumentMoniker": "Mini_Game\\GameBase.cs",
+              "ToolTip": "C:\\GitHub\\Mini_Game\\Mini_Game\\Mini_Game\\GameBase.cs",
+              "RelativeToolTip": "Mini_Game\\GameBase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-10T01:15:15.67Z",
+              "EditorCaption": ""
+            },
             {
               "$type": "Document",
               "DocumentIndex": 1,
@@ -32,33 +49,33 @@
               "RelativeDocumentMoniker": "Mini_Game\\RockPaperScissorsGame.cs",
               "ToolTip": "C:\\GitHub\\Mini_Game\\Mini_Game\\Mini_Game\\RockPaperScissorsGame.cs",
               "RelativeToolTip": "Mini_Game\\RockPaperScissorsGame.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC8AAAAfAAAAAAAAAA==",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADQAAAAFAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-09T11:16:13.04Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 2,
               "Title": "Lobby.cs",
               "DocumentMoniker": "C:\\GitHub\\Mini_Game\\Mini_Game\\Mini_Game\\Lobby.cs",
               "RelativeDocumentMoniker": "Mini_Game\\Lobby.cs",
               "ToolTip": "C:\\GitHub\\Mini_Game\\Mini_Game\\Mini_Game\\Lobby.cs",
               "RelativeToolTip": "Mini_Game\\Lobby.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAAAA0AAAAaAAAAAAAAAA==",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAFoAAAArAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-02T03:26:57.116Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 3,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\GitHub\\Mini_Game\\Mini_Game\\Mini_Game\\Program.cs",
               "RelativeDocumentMoniker": "Mini_Game\\Program.cs",
               "ToolTip": "C:\\GitHub\\Mini_Game\\Mini_Game\\Mini_Game\\Program.cs",
               "RelativeToolTip": "Mini_Game\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2025-10-01T05:32:57.563Z",
               "EditorCaption": ""
